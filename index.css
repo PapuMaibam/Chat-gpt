@@ -1,0 +1,143 @@
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+        background:#f8f9fb;
+        height:100vh;
+        display:flex;
+    }
+
+    /* ---------------------
+       Sidebar
+    ----------------------*/
+    .sidebar{
+        width:260px;
+        background:#ffffff;
+        border-right:1px solid #ddd;
+        padding:20px 15px;
+        display:flex;
+        flex-direction:column;
+        gap:20px;
+        overflow-y:auto;
+    }
+
+    .logo{
+        font-size:22px;
+        font-weight:600;
+        margin-bottom:10px;
+    }
+
+    .menu-item{
+        display:flex;
+        align-items:center;
+        padding:10px;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.2s;
+        font-size:15px;
+        color:#333;
+    }
+
+    .menu-item:hover{
+        background:#f0f2f7;
+    }
+
+    .menu-item i{
+        margin-right:12px;
+        font-size:17px;
+    }
+
+    /* Chats List */
+    .chats-title{
+        font-size:14px;
+        color:#555;
+        margin-top:10px;
+        margin-bottom:8px;
+    }
+
+    .chat-box{
+        background:#f7f7f7;
+        padding:10px;
+        margin-bottom:8px;
+        border-radius:6px;
+        font-size:14px;
+        color:#333;
+        cursor:pointer;
+        transition:0.2s;
+    }
+
+    .chat-box:hover{
+        background:#ebebeb;
+    }
+
+    /* ---------------------
+       Main Area
+    ----------------------*/
+    .main{
+        flex:1;
+        padding:20px 40px;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+    }
+
+    .header{
+        width:100%;
+        display:flex;
+        justify-content:flex-end;
+        margin-bottom:50px;
+    }
+
+    .upgrade-btn{
+        padding:8px 18px;
+        border-radius:20px;
+        background:#e9e4ff;
+        color:#5b3dff;
+        font-size:14px;
+        cursor:pointer;
+        border:none;
+    }
+
+    .title{
+        margin-top:20px;
+        font-size:32px;
+        font-weight:600;
+        color:#333;
+    }
+
+    .search-bar{
+        margin-top:30px;
+        width:60%;
+        display:flex;
+        align-items:center;
+        background:white;
+        border:1px solid #ddd;
+        border-radius:40px;
+        padding:12px 20px;
+    }
+
+    .search-bar input{
+        flex:1;
+        border:none;
+        outline:none;
+        font-size:16px;
+    }
+
+    .search-bar i{
+        font-size: 20px;
+        cursor: pointer;
+        padding-right: 20px;
+    }
+    .search-bar button{
+        width:40px;
+        height:40px;
+        border-radius:50%;
+        background:black;
+        border:none;
+        cursor:pointer;
+    }
